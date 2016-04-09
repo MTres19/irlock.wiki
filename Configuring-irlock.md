@@ -12,7 +12,7 @@ When you have connected the Arduino and opened the Serial Monitor, press the **P
 
 ![Follow cues in Serial Monitor](https://07f5a9757c636e7141e77badf9bfe185de6205fa.googledrive.com/host/0B_iE50uqUIIbdzdVbFlybTBaZzg)
 
-In the Serial Monitor, you should see the message `Serial connection successfully established.` If not, check that the Arduino IDE or PuTTY is configured to connect to the correct ttyACMx or COMx port, unplug and reconnect the Arduino, and repeat the steps above.
+In the Serial Monitor, you should see the message `Serial connection successfully established.` If not, check that the Arduino IDE or PuTTY is configured to connect to the correct ttyACMx or COMx port, that you are part of the `dialout` group (Linux only), and that the baud rate is set to 9600. Then, unplug and reconnect the Arduino, and repeat the steps above.
 
 You will be prompted whether the door is in a locked position. Reply by sending a **lowercase** "y" for yes or "n" for no.
 
@@ -20,4 +20,4 @@ The Arduino will next ask for a password. The password **must** be three or more
 
 The Arduino will finally offer to generate a file for the irplus Android app. This is currently experimental and may not work. Simply reply with a lowercase "n" if you do not wish to use this functionality.
 
-The Arduino then closes the Serial connection. Initial configuration is complete.
+The Arduino then closes the Serial connection. Configuration is complete.
