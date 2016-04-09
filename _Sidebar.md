@@ -6,3 +6,4 @@
 1. [Initial Configuration of irlock](https://github.com/MTres19/irlock/wiki/Initial-Configuration-of-irlock)
 1. [Calibrating Smartphone with LED](https://github.com/MTres19/irlock/wiki/Calibrating-Smartphone-with-LED)
 1. [Calibrating Smartphone with irplus File](https://github.com/MTres19/irlock/wiki/Calibrating-Smartphone-with-irplus-File)
+1. [Using Basic irlock Features](https://github.com/MTres19/irlock/wiki/Using-Basic-irlock-Features)
