@@ -1,0 +1,2 @@
+## Description
+This method of using irlock allows use by a wider range of devices by making use of irplus's system for importing and exporting XML files. This feature has not yet been tested, so instructions will be "coming soon."
