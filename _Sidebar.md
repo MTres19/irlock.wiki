@@ -8,5 +8,5 @@
 1. [Calibrating Smartphone with irplus File](https://github.com/MTres19/irlock/wiki/Calibrating-Smartphone-with-irplus-File)
 1. [Using Basic irlock Features](https://github.com/MTres19/irlock/wiki/Using-Basic-irlock-Features)
 
-## Reference
+### Reference
 1. [Information about IR Protocol](https://github.com/MTres19/irlock/wiki/Information-About-IR-Protocols)
