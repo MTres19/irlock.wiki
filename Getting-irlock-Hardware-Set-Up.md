@@ -11,3 +11,4 @@ The comments of the Arduino sketch explain the schematic, but for easier referen
 * Make sure that the servo is supplied with enough power. (The Arduino is not enough.)
 * Make sure that there is a common ground connection between the servo and the Arduino.
 * Make sure that there aren't any short circuits if you're building on metal.
+* Follow your OEM's pinouts for peripherals, not mine.
