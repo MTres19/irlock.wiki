@@ -12,6 +12,9 @@ Download the Arduino IDE from [the Arduino website](https://www.arduino.cc/en/Ma
 ## Install the IR Library
 Download `Arduino-IRremote-dev.zip` from [here](https://github.com/z3t0/Arduino-IRremote/releases). Then open the Arduino IDE, go to Sketch > Include Library > Add .ZIP Library, and open `Arduino-IRremote-dev.zip`. If the Arduino IDE adds extra `#include` statements at the beginning of the code, remove them. (irlock already has them included.)
 
+## Before you flash
+Depending on your type of lock, the default values for lockedPosition and unlockedPosition may be incorrect. Modify the `#define lockedPosition` and `#define unlockedPosition` to suit your needs. You may need to test, modify, and reflash, too.
+
 ## Flash irlock to Arduino
 Download an irlock release from [here](https://github.com/MTres19/irlock/releases). Open irlock.ino in the Arduino IDE, make sure your board is selected and attached to the correct ttyACMx or COMx port, and click "Upload." If all goes well, your Arduino will now be running irlock. Note that on Linux you must be part of the `dialout` group to communicate with the Arduino. (The IDE should offer to change this if need be.)
 
