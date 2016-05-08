@@ -1,12 +1,12 @@
 ## First Boot
-When you first flash irlock or boot the Arduino, the following message may appear on the LCD:
+When you first flash irlock or boot the Arduino, you will need to set the lock status and password.
+
+Press the **Prgm** button. The following message will appear:
 
 ![Press Prgm when connected to PC](https://0a356e2a285cb9b71d31d95411dfdfd33aa679a7.googledrive.com/host/0B_iE50uqUIIbbXprVHVJVDhwb0E)
 
-If it does not, press the **Prgm** button. The message will appear. You can also press the **Prgm** button at any time to launch irlock configuration.
-
 ## Configuring the Arduino
-If the Arduino is not connected to a computer, connect it. In the Arduino IDE, open the _Serial Monitor_, or use a standalone program such as PuTTY configured for Serial communication at 9600 baud.
+If the Arduino is not connected to a computer, connect it. In the Arduino IDE, open the _Serial Monitor_, or use a standalone program such as PuTTY configured for Serial communication at 9600 baud. (Standalone programs are not recommended---possible issues with PuTTY.)
 
 When you have connected the Arduino and opened the Serial Monitor, press the **Prgm** button again. The following message will appear on the LCD:
 
